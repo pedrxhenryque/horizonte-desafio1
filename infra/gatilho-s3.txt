@@ -1,0 +1,4 @@
+Evento S3: todos os eventos de criação de objeto
+Bucket: horizonte-tech-pedrohenriquesousarodrigues-sep26
+Prefixo: raw/   Sufixo: nenhum
+Destino: Lambda horizonte-ingestao
